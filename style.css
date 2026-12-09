@@ -1,24 +1,24 @@
 /* Colors and sizes live in variables, so the theme can change in one place */
 :root {
-  --bg: #f4f6f9;
+  --bg: #fdf6f9;
   --surface: #ffffff;
-  --ink: #101828;
-  --muted: #4a5568;
-  --line: #d5dbe5;
-  --accent: #1f4fd8;
+  --ink: #2a1520;
+  --muted: #6b4a5a;
+  --line: #ecd5de;
+  --accent: #b83280;
   --accent-ink: #ffffff;
   --max: 46rem;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --bg: #0d1220;
-  --surface: #151c2f;
-  --ink: #e8ecf5;
-  --muted: #a3adc2;
-  --line: #2a3350;
-  --accent: #7ea2ff;
-  --accent-ink: #0d1220;
+  --bg: #1a1016;
+  --surface: #25171f;
+  --ink: #f6e9ef;
+  --muted: #c3a5b4;
+  --line: #3d2a35;
+  --accent: #f08cb8;
+  --accent-ink: #1a1016;
   color-scheme: dark;
 }
 
